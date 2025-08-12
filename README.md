@@ -1,0 +1,2 @@
+# Lokochat
+Chat aleatorio 
